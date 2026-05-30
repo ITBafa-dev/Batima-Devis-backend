@@ -1,3 +1,6 @@
+ 
+
+//C:\Users\user\Desktop\IT-BAFA-Devis - Copie\backendDevis\src\app.js
 const express = require("express");
 const cors = require("cors");
 
@@ -12,6 +15,9 @@ const sous_prestationsRoutes = require("./modules/sous_prestations/routes");
 const catalogueDependancesRoutes =
   require("./modules/catalogueDependances/catalogueDependances.routes");
 const settingsRoutes = require("./modules/settings/settings.routes");
+
+const facturesRoutes = require("./modules/factures/factures.routes");
+
 
 const app = express();
 const db = require("./db/db");
@@ -65,6 +71,8 @@ app.use("/api/users", require("./modules/users/users.routes"));
 app.use("/api/profil", require("./modules/profil/profil.routes"));
 app.use("/api/dashboard", require("./modules/dashboard/dashboard.routes"));
 app.use("/api/settings", settingsRoutes);
+app.use("/api/factures", facturesRoutes);
+
 
 
 module.exports = app;

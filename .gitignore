@@ -21,3 +21,6 @@ out
 
 # IDE
 .vscode
+
+# uploads (IMPORTANT)
+uploads/
